@@ -139,7 +139,7 @@ print("\nTop 10 features by influence on churn:")
 print(coef_df.head(10))
 
 # ---------------------------------------------------------------------------
-# Observations (update with your actual numbers after running)
+# Observations
 # ---------------------------------------------------------------------------
 # 1. The model achieves reasonably strong accuracy, but recall for the churn
 #    class is typically lower than precision, since the dataset is imbalanced
